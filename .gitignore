@@ -1,0 +1,81 @@
+# ==============================================================================
+# .gitignore cho dự án Việt hóa Ren'Py (Love Yuri & More☆Love Yuri)
+# ==============================================================================
+
+# --- Ren'Py: File biên dịch, đóng gói & runtime ---
+*.rpyc
+*.rpymc
+*.rpyb
+*.rpa
+*.save
+persistent
+**/cache/
+**/saves/
+**/tmp/
+log.txt
+errors.txt
+traceback.txt
+lint.txt
+project.json
+dialogue.tab
+
+# --- Ren'Py: Thư viện, bản build & file thực thi ---
+**/lib/
+**/renpy/
+*-dists/
+*.exe
+*.dll
+*.so
+*.dylib
+*.app/
+*.apk
+*.aab
+*.ipa
+
+# --- Tài nguyên media & font gốc của game (tránh làm nặng repo) ---
+**/game/audio/
+**/game/images/
+**/game/movie/
+**/game/font/
+**/game/gui/**/*.png
+**/game/gui/**/*.jpg
+**/game/gui/**/*.webp
+**/game/*.ttf
+**/game/*.otf
+**/icon.ico
+
+# --- Nested Git repo trong bản game gốc (1.2GB .git riêng) ---
+More Love Yuri/moreloveyuri en/moreloveyuri en/
+
+# (Tùy chọn) Bỏ dấu # dưới đây nếu bạn không cần track thư mục game EN của Phần 1:
+# Love yuri/Love Yuri EN/
+
+# --- File tạm Office / Excel (cho UI文本.xlsx và tài liệu) ---
+~$*.xlsx
+~$*.xls
+~$*.docx
+~$*.doc
+*.tmp
+
+# --- Python (nếu dùng script hỗ trợ dịch thuật / kiểm tra .rpy) ---
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+
+# --- Editor / IDE ---
+# Giữ lại .vscode/settings.json ở thư mục gốc, bỏ qua các file/thư mục .vscode khác
+.vscode/*
+!.vscode/settings.json
+**/*/.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- Hệ điều hành ---
+.DS_Store
+Thumbs.db
+desktop.ini
+*~

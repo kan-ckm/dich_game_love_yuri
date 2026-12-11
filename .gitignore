@@ -22,6 +22,7 @@ dialogue.tab
 # --- Ren'Py: Thư viện, bản build & file thực thi ---
 **/lib/
 **/renpy/
+renpy-*-sdk/
 *-dists/
 *.exe
 *.dll

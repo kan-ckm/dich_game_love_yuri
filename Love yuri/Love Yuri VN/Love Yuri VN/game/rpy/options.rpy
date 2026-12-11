@@ -7,7 +7,7 @@ define config.developer = True
 define config.layers = ['master', 'background', 'middle', 'forward', 'role', 'transient', 'screens', 'overlay']
 init python:
     register_3d_layer('background', 'role','transient')
-    config.language = "english"
+    config.language = "vietnamese"
 
 #渲染器
 define config.gl2 = True

@@ -148,7 +148,7 @@ translate vietnamese start_fa15c8ae:
 translate vietnamese start_b18b2750:
 
     # shuyu "……收拾一下吧。"
-    shuyu "…Dọn dẹp thôi."
+    shuyu "…Dọn dẹp thôi nào."
 
 # game/rpy/scripts/script.rpy:94
 translate vietnamese start_da7c7571:

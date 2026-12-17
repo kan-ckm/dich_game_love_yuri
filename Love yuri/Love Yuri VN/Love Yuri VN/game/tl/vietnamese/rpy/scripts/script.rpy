@@ -412,7 +412,7 @@ translate vietnamese start_05c733b6:
 translate vietnamese start_924c85bb:
 
     # "少女立刻伸手掩在自己胸前，在她通红的脸蛋跟嗔怪的注视下，我心虚地移开了视线。"
-    "Cô gái lập tức lấy tay che ngực, mặt đỏ bừng, ánh mắt trách móc khiến tôi chột dạ quay đi chỗ khác."
+    "Em ấy lập tức lấy tay che ngực, mặt đỏ bừng, ánh mắt trách móc khiến tôi chột dạ quay đi chỗ khác."
 
 # game/rpy/scripts/script.rpy:174
 translate vietnamese start_0b4e7f73:

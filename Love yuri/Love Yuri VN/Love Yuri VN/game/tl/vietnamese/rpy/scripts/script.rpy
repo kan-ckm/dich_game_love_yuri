@@ -148,7 +148,7 @@ translate vietnamese start_fa15c8ae:
 translate vietnamese start_b18b2750:
 
     # shuyu "……收拾一下吧。"
-    shuyu "…Dọn dẹp thôi."
+    shuyu "…Dọn dẹp thôi nào."
 
 # game/rpy/scripts/script.rpy:94
 translate vietnamese start_da7c7571:
@@ -358,7 +358,7 @@ translate vietnamese start_c25a9013:
 translate vietnamese start_4ff82a21:
 
     # luxi "……呼，难怪外面没看见……"
-    luxi "…Phù, hèn gì ở ngoài không thấy…"
+    luxi "…Ra vậy, hèn gì ở ngoài không thấy…"
 
 # game/rpy/scripts/script.rpy:162
 translate vietnamese start_55e718b7:
@@ -376,7 +376,7 @@ translate vietnamese start_53e44edf:
 translate vietnamese start_40dc966e:
 
     # "我咽了口口水，边往外走边说。"
-    "Tôi nuốt nước bọt, vừa nói vừa bước ra ngoài."
+    "Tôi bình tĩnh lại, vừa nói vừa bước ra ngoài."
 
 # game/rpy/scripts/script.rpy:167
 translate vietnamese start_7eb8ee76:
@@ -412,7 +412,7 @@ translate vietnamese start_05c733b6:
 translate vietnamese start_924c85bb:
 
     # "少女立刻伸手掩在自己胸前，在她通红的脸蛋跟嗔怪的注视下，我心虚地移开了视线。"
-    "Cô gái lập tức lấy tay che ngực, mặt đỏ bừng, ánh mắt trách móc khiến tôi chột dạ quay đi chỗ khác."
+    "Em ấy lập tức lấy tay che ngực, mặt đỏ bừng, ánh mắt trách móc khiến tôi chột dạ quay đi chỗ khác."
 
 # game/rpy/scripts/script.rpy:174
 translate vietnamese start_0b4e7f73:

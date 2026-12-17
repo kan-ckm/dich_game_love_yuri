@@ -460,7 +460,7 @@ translate vietnamese start_e18642ce:
 translate vietnamese start_ab4c5575:
 
     # "拖鞋跟浴巾都忘拿了。"
-    "Quên cả dép lẫn khăn tắm rồi."
+    "Quên cả dép lẫn khăn tắm mất rồi."
 
 # game/rpy/scripts/script.rpy:185
 translate vietnamese start_551c0d59:

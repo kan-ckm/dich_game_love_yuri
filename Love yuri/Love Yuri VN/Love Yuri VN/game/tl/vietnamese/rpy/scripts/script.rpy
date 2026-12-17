@@ -436,7 +436,7 @@ translate vietnamese start_e4f2c682:
 translate vietnamese start_71ddcec6:
 
     # "——紧张死我了。"
-    "—Hồi hộp muốn chết."
+    "—Làm mình bối rối thật chứ."
 
 # game/rpy/scripts/script.rpy:180
 translate vietnamese start_9d7c2a67:

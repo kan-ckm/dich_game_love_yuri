@@ -376,7 +376,7 @@ translate vietnamese start_53e44edf:
 translate vietnamese start_40dc966e:
 
     # "我咽了口口水，边往外走边说。"
-    "Tôi nuốt nước bọt, vừa nói vừa bước ra ngoài."
+    "Tôi bình tĩnh lại, vừa nói vừa bước ra ngoài."
 
 # game/rpy/scripts/script.rpy:167
 translate vietnamese start_7eb8ee76:

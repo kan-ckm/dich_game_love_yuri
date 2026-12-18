@@ -1300,7 +1300,7 @@ translate vietnamese start_7d128cdf:
 translate vietnamese start_37d520a9:
 
     # luxi "……我有我的打算。"
-    luxi "…Em tự có tính toán của em."
+    luxi "…Em tự có tính toán của riêng mình."
 
 # game/rpy/scripts/script.rpy:426
 translate vietnamese start_93880799:

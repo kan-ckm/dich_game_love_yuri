@@ -814,7 +814,7 @@ translate vietnamese start_d8ecbff4:
 translate vietnamese start_c2dcca8d:
 
     # zebian "这种篇幅的肉戏，就算我们这边和之前一样睁一只眼闭一只眼……也没办法当作没看见了呀！"
-    "Cảnh nóng dài cỡ này thì kể cả bên chị có nhắm một mắt mở một mắt như mọi lần… cũng không thể coi như không thấy được đâu!"
+    "Cảnh nóng dài cỡ này thì kể cả bên chị có mắt nhắm mắt mở như mọi lần… cũng không thể coi như không thấy được đâu!"
 
 # game/rpy/scripts/script.rpy:287
 translate vietnamese start_63074dff:

@@ -1570,7 +1570,7 @@ translate vietnamese start_e3587633:
 translate vietnamese start_53097fba:
 
     # "只不过来的时间有点太不凑巧了吧！"
-    "Có điều tới đúng lúc chẳng ra làm sao!"
+    "Chỉ có điều tới chẳng đúng lúc gì cả!"
 
 # game/rpy/scripts/script.rpy:516
 translate vietnamese start_d67e818b:

@@ -1498,7 +1498,7 @@ translate vietnamese start_ea4ac631:
 translate vietnamese start_04f1b400:
 
     # "我也无法挺起胸膛告诉他们我一直在写女孩子之间的擦边球恋爱故事来赚取生活费。"
-    "và tôi cũng không thể ưỡn ngực nói với họ rằng mình kiếm tiền sinh hoạt bằng cách viết truyện tình cảm mấp mé giữa các cô gái."
+    "và tôi cũng không thể ưỡn ngực tự hào nói với họ rằng mình kiếm tiền sinh hoạt bằng cách viết truyện tình cảm mấp mé giữa các cô gái."
 
 # game/rpy/scripts/script.rpy:499
 translate vietnamese start_83bd21af:

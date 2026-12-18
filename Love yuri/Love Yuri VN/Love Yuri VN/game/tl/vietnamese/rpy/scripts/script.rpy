@@ -1504,7 +1504,7 @@ translate vietnamese start_04f1b400:
 translate vietnamese start_83bd21af:
 
     # "所以我的笔名什么的，根本提都没有提起过。"
-    "Vì thế bút danh của tôi, tôi chưa từng nhắc tới bao giờ."
+    "Vì thế bút danh của tôi, tôi chưa từng được nhắc tới bao giờ."
 
 # game/rpy/scripts/script.rpy:500
 translate vietnamese start_3440164a:

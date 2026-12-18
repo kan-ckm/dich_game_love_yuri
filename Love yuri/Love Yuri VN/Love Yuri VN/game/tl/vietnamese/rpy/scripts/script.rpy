@@ -808,7 +808,7 @@ translate vietnamese start_3cc7f5da:
 translate vietnamese start_d8ecbff4:
 
     # "我拍了拍脑袋，仔细想了想，好像确实写得有那么一点长了？"
-    "Tôi gõ gõ lên đầu, nghĩ kỹ lại thì hình như viết hơi dài thật?"
+    "Tôi gõ lên đầu, nghĩ kỹ lại thì hình như viết hơi dài thật?"
 
 # game/rpy/scripts/script.rpy:286
 translate vietnamese start_c2dcca8d:

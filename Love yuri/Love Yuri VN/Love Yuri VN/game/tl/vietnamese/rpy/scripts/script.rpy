@@ -2344,7 +2344,7 @@ translate vietnamese start_7043a49d:
 translate vietnamese start_1b187145:
 
     # "但说不定对她来说这样也已经是太过于刺激了？"
-    "nhưng biết đâu với con bé như vậy cũng đã quá kích thích rồi?"
+    "nhưng biết đâu với con bé như vậy cũng đã là quá kích thích rồi?"
 
 # game/rpy/scripts/script.rpy:711
 translate vietnamese start_72a7ecee:

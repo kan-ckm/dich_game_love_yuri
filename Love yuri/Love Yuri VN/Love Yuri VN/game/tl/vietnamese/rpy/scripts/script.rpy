@@ -2236,7 +2236,7 @@ translate vietnamese start_4c394f08:
 translate vietnamese start_0c7fb90d:
 
     # "我适时地没有继续往下问什么，话题也在这暂时告一段落。"
-    "Tôi biết ý không hỏi thêm, câu chuyện tạm dừng ở đó."
+    "Tôi biết ý đành không hỏi gì thêm, câu chuyện tạm dừng ở đó."
 
 # game/rpy/scripts/script.rpy:674
 translate vietnamese start_fe7f2cb4:

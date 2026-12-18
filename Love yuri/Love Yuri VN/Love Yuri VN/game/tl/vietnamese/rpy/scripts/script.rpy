@@ -610,7 +610,7 @@ translate vietnamese start_e18642ce_1:
 translate vietnamese start_c4ef578f:
 
     # "敲击键盘的手猛然间停了下来。"
-    "Bàn tay đang gõ phím khựng lại."
+    "Bàn tay đang gõ phím bỗng dưng khựng lại."
 
 # game/rpy/scripts/script.rpy:229
 translate vietnamese start_0fd0df11:

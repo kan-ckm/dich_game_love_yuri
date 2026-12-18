@@ -664,7 +664,7 @@ translate vietnamese start_3b66d35c:
 translate vietnamese start_09afe75e:
 
     # "重新审阅自己刚才写下的文字，喉咙深处不由地发出了一声呻吟。"
-    "Đọc lại những gì mình vừa viết, từ sâu trong cổ họng tôi bất giác bật ra một tiếng than khổ sở."
+    "Đọc lại những gì mình vừa viết, từ sâu trong lòng tôi bất giác bật ra một tiếng thở dài."
 
 # game/rpy/scripts/script.rpy:252
 translate vietnamese start_de6fc83e:

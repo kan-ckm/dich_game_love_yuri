@@ -1374,7 +1374,7 @@ translate vietnamese start_d94f8645:
     # shuyu "……那个，我说……"
     shuyu "…Này, chị nói…"
 
-# game/rpy/scripts/script.rpy:460
+# game/rpy/scripts/script.rpy:460làm 
 translate vietnamese start_c014cfce:
 
     # luxi "………………"
@@ -1636,7 +1636,7 @@ translate vietnamese start_8a298b44_1:
 translate vietnamese start_0d79dbc4:
 
     # "我对上鹿溪认真的眼神，心里有些发慌。"
-    "Bắt gặp ánh mắt nghiêm túc của Lu Xi, tôi bắt đầu cuống."
+    "Bắt gặp ánh mắt nghiêm túc của Lu Xi, tôi bắt đầu hơi cuống."
 
 # game/rpy/scripts/script.rpy:532
 translate vietnamese start_29d8ff36:

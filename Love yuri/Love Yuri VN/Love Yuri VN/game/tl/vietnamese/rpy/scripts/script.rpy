@@ -1582,7 +1582,7 @@ translate vietnamese start_d67e818b:
 translate vietnamese start_fa05d589:
 
     # luxi "你没听说过她吗？"
-    luxi "Chị chưa nghe tên cô ấy à?"
+    luxi "Chị chưa nghe danh cô ấy à?"
 
 # game/rpy/scripts/script.rpy:518
 translate vietnamese start_21725061:

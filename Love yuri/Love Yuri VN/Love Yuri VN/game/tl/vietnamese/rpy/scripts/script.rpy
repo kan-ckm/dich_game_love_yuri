@@ -1246,7 +1246,7 @@ translate vietnamese start_59ecd557_2:
 translate vietnamese start_e976c729:
 
     # "没有回答。"
-    "Không có tiếng trả lời."
+    "Em ấy không trả lời."
 
 # game/rpy/scripts/script.rpy:414
 translate vietnamese start_2568a038:

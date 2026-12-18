@@ -916,7 +916,7 @@ translate vietnamese start_75d3dd3d:
 translate vietnamese start_57bec079:
 
     # shuyu "……我会尽力的。"
-    "…Em sẽ cố hết sức."
+    "…Em sẽ cố hết sức mà!"
 
 # game/rpy/scripts/script.rpy:307
 translate vietnamese start_c6f84877:

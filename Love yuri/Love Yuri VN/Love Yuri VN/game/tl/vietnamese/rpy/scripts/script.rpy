@@ -1978,7 +1978,7 @@ translate vietnamese start_afed5395:
 translate vietnamese start_98b20ba3:
 
     # "在我的注视之下，她不情不愿地清了清嗓子，然后——"
-    "Dưới ánh mắt của tôi, con bé miễn cưỡng hắng giọng, rồi—"
+    "Dưới ánh mắt của tôi, con bé miễn cưỡng hắng giọng—"
 
 # game/rpy/scripts/script.rpy:615
 translate vietnamese start_89a8ee0c:

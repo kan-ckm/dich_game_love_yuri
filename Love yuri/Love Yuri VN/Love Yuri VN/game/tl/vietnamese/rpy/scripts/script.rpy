@@ -1552,7 +1552,7 @@ translate vietnamese start_1106764b:
 translate vietnamese start_e83009b3:
 
     # luxi "终点网目前最火的百合作者……最近她的作品要改编成广播剧，还准备出周边……"
-    luxi "Tác giả yuri hot nhất trang Chung Điểm hiện giờ… dạo này truyện của cô ấy sắp được chuyển thể thành truyện audio, còn chuẩn bị ra merch nữa…"
+    luxi "Tác giả yuri hot nhất trang Chung Tiên hiện giờ… dạo này truyện của cô ấy sắp được chuyển thể thành truyện audio, còn chuẩn bị ra merch nữa…"
 
 # game/rpy/scripts/script.rpy:513
 translate vietnamese start_5486a3a8_1:

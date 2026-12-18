@@ -2026,7 +2026,7 @@ translate vietnamese start_d4dc5675:
 translate vietnamese start_cdb1c9db:
 
     # "当初看到配音表的时候倒还没什么感觉，以为在那个业界这属于比较常规的圈名。"
-    "Hồi xem danh sách lồng tiếng tôi cũng chẳng thấy gì, cứ tưởng trong giới đó đây là kiểu nghệ danh khá bình thường."
+    "Hồi xem danh sách lồng tiếng tôi cũng chẳng nghĩ gì nhiều, cứ tưởng trong giới đó đây là kiểu nghệ danh khá bình thường."
 
 # game/rpy/scripts/script.rpy:626
 translate vietnamese start_9a9926c9:

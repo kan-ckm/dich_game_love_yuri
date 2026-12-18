@@ -1252,7 +1252,7 @@ translate vietnamese start_e976c729:
 translate vietnamese start_2568a038:
 
     # "她埋下了头，看不见脸上的表情。"
-    "Con bé cúi gằm mặt, tôi không nhìn thấy biểu cảm."
+    "Con bé cúi gằm mặt xuống, tôi không nhìn thấy biểu cảm."
 
 # game/rpy/scripts/script.rpy:415
 translate vietnamese start_39013253:

@@ -1390,7 +1390,7 @@ translate vietnamese start_1847a930:
 translate vietnamese start_959e1f7a:
 
     # shuyu "……我去趟厕所。"
-    shuyu "…Chị đi vệ sinh chút."
+    shuyu "…C-Chị đi vệ sinh chút."
 
 # game/rpy/scripts/script.rpy:465
 translate vietnamese start_e3bc84ad:

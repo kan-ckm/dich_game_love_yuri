@@ -1930,13 +1930,13 @@ translate vietnamese start_18dc9ff2:
 translate vietnamese start_5406bbb6:
 
     # shuyu "那我否认也没有意义了呀。"
-    shuyu "Vậy bây giờ chị có chối cũng vô nghĩa rồi."
+    shuyu "Vậy bây giờ chị có chối cũng vô nghĩa thôi."
 
 # game/rpy/scripts/script.rpy:606
 translate vietnamese start_9987e54f:
 
     # "我耸了耸肩膀，放弃了这难看的最后挣扎。"
-    "Tôi nhún vai, bỏ cuộc giãy giụa cuối cùng khó coi này."
+    "Tôi nhún vai, bỏ cuộc trong sự giãy giụa cuối cùng khó coi này."
 
 # game/rpy/scripts/script.rpy:607
 translate vietnamese start_f0c68126:

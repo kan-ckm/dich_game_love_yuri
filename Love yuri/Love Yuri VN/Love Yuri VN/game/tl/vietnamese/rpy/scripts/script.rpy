@@ -580,7 +580,7 @@ translate vietnamese start_00545614:
 translate vietnamese start_a5bee55c:
 
     # "事到如今，我的名字已经几乎跟“百合”这个题材捆绑在一起了，不管我喜不喜欢，这都已经变成了事实。"
-    "Đến giờ, tên tôi gần như đã gắn chặt với thể loại “yuri”. Dù tôi có thích hay không, chuyện đó cũng thành sự thật rồi."
+    "Đến giờ, tên tôi gần như đã gắn chặt với thể loại “yuri”. Dù tôi có thích hay không, chuyện đó cũng là sự thật rồi."
 
 # game/rpy/scripts/script.rpy:223
 translate vietnamese start_f0fe7636_2:

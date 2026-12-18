@@ -1576,7 +1576,7 @@ translate vietnamese start_53097fba:
 translate vietnamese start_d67e818b:
 
     # shuyu "听起来很厉害的样子！"
-    shuyu "Nghe có vẻ ghê gớm nhỉ!"
+    shuyu "Nghe có vẻ ấn tượng đấy nhỉ!"
 
 # game/rpy/scripts/script.rpy:517
 translate vietnamese start_fa05d589:

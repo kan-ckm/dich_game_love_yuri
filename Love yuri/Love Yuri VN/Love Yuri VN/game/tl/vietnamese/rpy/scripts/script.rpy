@@ -1930,7 +1930,7 @@ translate vietnamese start_18dc9ff2:
 translate vietnamese start_5406bbb6:
 
     # shuyu "那我否认也没有意义了呀。"
-    shuyu "Vậy chị có chối cũng vô nghĩa thôi."
+    shuyu "Vậy bây giờ chị có chối cũng vô nghĩa rồi."
 
 # game/rpy/scripts/script.rpy:606
 translate vietnamese start_9987e54f:

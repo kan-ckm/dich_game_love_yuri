@@ -1588,7 +1588,7 @@ translate vietnamese start_fa05d589:
 translate vietnamese start_21725061:
 
     # shuyu "像是这么厉害的人，我听过的话应该会有印象才对。"
-    shuyu "Người ghê gớm cỡ đó, nếu từng nghe qua chắc chị phải có ấn tượng chứ."
+    shuyu "Với một người như vậy, nếu từng nghe qua chắc chị phải có ấn tượng chứ."
 
 # game/rpy/scripts/script.rpy:521
 translate vietnamese start_712f56e1:

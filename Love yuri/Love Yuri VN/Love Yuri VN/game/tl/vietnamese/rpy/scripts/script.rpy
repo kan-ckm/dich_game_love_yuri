@@ -2080,7 +2080,7 @@ translate vietnamese start_fc4b0459:
 translate vietnamese start_e46a249d:
 
     # luxi "……究竟是哪里配得不好啊！？"
-    luxi "…Rốt cuộc em lồng dở chỗ nào hả!?"
+    luxi "…Rốt cuộc em lồng tiếng dở chỗ nào hả!?"
 
 # game/rpy/scripts/script.rpy:638
 translate vietnamese start_c9165e1c:

@@ -1366,7 +1366,7 @@ translate vietnamese start_648d09e2:
 translate vietnamese start_2a342eab:
 
     # "这个场面……也太让人胃部不适了。"
-    "Khung cảnh này… làm người ta muốn đau dạ dày quá."
+    "Khung cảnh này… làm người ta buồn nôn quá đi."
 
 # game/rpy/scripts/script.rpy:458
 translate vietnamese start_d94f8645:
@@ -1384,7 +1384,7 @@ translate vietnamese start_c014cfce:
 translate vietnamese start_1847a930:
 
     # "可怖的视线，把我到嘴边的询问瞪回了肚子里。"
-    "Ánh mắt đáng sợ ấy trừng câu hỏi đã lên tới miệng tôi ngược trở vào bụng."
+    "Ánh mắt đáng sợ ấy khiến câu hỏi tôi định thốt ra phải nghẹn lại."
 
 # game/rpy/scripts/script.rpy:463
 translate vietnamese start_959e1f7a:

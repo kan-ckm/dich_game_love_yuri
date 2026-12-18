@@ -1162,7 +1162,7 @@ translate vietnamese start_442941ca_2:
 translate vietnamese start_a69c30d6:
 
     # shuyu "……好了"
-    shuyu "…Xong."
+    shuyu "…Được rồi."
 
 # game/rpy/scripts/script.rpy:380
 translate vietnamese start_4927d55c:

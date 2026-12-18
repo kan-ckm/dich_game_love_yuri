@@ -1858,7 +1858,7 @@ translate vietnamese start_8c3dc073:
 translate vietnamese start_a35a6f11:
 
     # shuyu "……你是怎么知道《双生》要改编成广播剧的？"
-    shuyu "…Sao em biết 《Song Sinh》 sắp được chuyển thể thành truyện audio?"
+    shuyu "…Sao mà em biết 《Song Sinh》 sắp được chuyển thể thành truyện audio?"
 
 # game/rpy/scripts/script.rpy:590
 translate vietnamese start_4e4ffc04:

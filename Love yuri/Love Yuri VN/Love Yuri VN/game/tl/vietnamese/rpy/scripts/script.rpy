@@ -436,7 +436,7 @@ translate vietnamese start_e4f2c682:
 translate vietnamese start_71ddcec6:
 
     # "——紧张死我了。"
-    "—Hồi hộp muốn chết."
+    "—Làm mình bối rối thật chứ."
 
 # game/rpy/scripts/script.rpy:180
 translate vietnamese start_9d7c2a67:
@@ -460,7 +460,7 @@ translate vietnamese start_e18642ce:
 translate vietnamese start_ab4c5575:
 
     # "拖鞋跟浴巾都忘拿了。"
-    "Quên cả dép lẫn khăn tắm rồi."
+    "Quên cả dép lẫn khăn tắm mất rồi."
 
 # game/rpy/scripts/script.rpy:185
 translate vietnamese start_551c0d59:
@@ -580,7 +580,7 @@ translate vietnamese start_00545614:
 translate vietnamese start_a5bee55c:
 
     # "事到如今，我的名字已经几乎跟“百合”这个题材捆绑在一起了，不管我喜不喜欢，这都已经变成了事实。"
-    "Đến giờ, tên tôi gần như đã gắn chặt với thể loại “yuri”. Dù tôi có thích hay không, chuyện đó cũng thành sự thật rồi."
+    "Đến giờ, tên tôi gần như đã gắn chặt với thể loại “yuri”. Dù tôi có thích hay không, chuyện đó cũng là sự thật rồi."
 
 # game/rpy/scripts/script.rpy:223
 translate vietnamese start_f0fe7636_2:
@@ -592,7 +592,7 @@ translate vietnamese start_f0fe7636_2:
 translate vietnamese start_ba29014a:
 
     # "笔下的对象在浴室里上演着读者们应该会喜闻乐见的喜剧事件，有意无意的色气描写是必不可少的配餐……"
-    "Các nhân vật của tôi đang diễn một màn dở khóc dở cười trong phòng tắm mà độc giả hẳn sẽ khoái, và mấy đoạn tả gợi cảm nửa vô tình nửa cố ý là món ăn kèm không thể thiếu…"
+    "Các nhân vật của tôi đang diễn một màn dở khóc dở cười trong phòng tắm mà độc giả hẳn sẽ khoái, và mấy đoạn tả gợi cảm tinh tế là món ăn kèm không thể thiếu…"
 
 # game/rpy/scripts/script.rpy:225
 translate vietnamese start_d808ab9b:
@@ -610,7 +610,7 @@ translate vietnamese start_e18642ce_1:
 translate vietnamese start_c4ef578f:
 
     # "敲击键盘的手猛然间停了下来。"
-    "Bàn tay đang gõ phím khựng lại."
+    "Bàn tay đang gõ phím bỗng dưng khựng lại."
 
 # game/rpy/scripts/script.rpy:229
 translate vietnamese start_0fd0df11:
@@ -664,7 +664,7 @@ translate vietnamese start_3b66d35c:
 translate vietnamese start_09afe75e:
 
     # "重新审阅自己刚才写下的文字，喉咙深处不由地发出了一声呻吟。"
-    "Đọc lại những gì mình vừa viết, từ sâu trong cổ họng tôi bất giác bật ra một tiếng than khổ sở."
+    "Đọc lại những gì mình vừa viết, từ sâu trong lòng tôi bất giác bật ra một tiếng thở dài."
 
 # game/rpy/scripts/script.rpy:252
 translate vietnamese start_de6fc83e:
@@ -808,13 +808,13 @@ translate vietnamese start_3cc7f5da:
 translate vietnamese start_d8ecbff4:
 
     # "我拍了拍脑袋，仔细想了想，好像确实写得有那么一点长了？"
-    "Tôi gõ gõ lên đầu, nghĩ kỹ lại thì hình như viết hơi dài thật?"
+    "Tôi gõ lên đầu, nghĩ kỹ lại thì hình như viết hơi dài thật?"
 
 # game/rpy/scripts/script.rpy:286
 translate vietnamese start_c2dcca8d:
 
     # zebian "这种篇幅的肉戏，就算我们这边和之前一样睁一只眼闭一只眼……也没办法当作没看见了呀！"
-    "Cảnh nóng dài cỡ này thì kể cả bên chị có nhắm một mắt mở một mắt như mọi lần… cũng không thể coi như không thấy được đâu!"
+    "Cảnh nóng dài cỡ này thì kể cả bên chị có mắt nhắm mắt mở như mọi lần… cũng không thể coi như không thấy được đâu!"
 
 # game/rpy/scripts/script.rpy:287
 translate vietnamese start_63074dff:
@@ -916,7 +916,7 @@ translate vietnamese start_75d3dd3d:
 translate vietnamese start_57bec079:
 
     # shuyu "……我会尽力的。"
-    "…Em sẽ cố hết sức."
+    "…Em sẽ cố hết sức mà!"
 
 # game/rpy/scripts/script.rpy:307
 translate vietnamese start_c6f84877:
@@ -1162,7 +1162,7 @@ translate vietnamese start_442941ca_2:
 translate vietnamese start_a69c30d6:
 
     # shuyu "……好了"
-    shuyu "…Xong."
+    shuyu "…Được rồi."
 
 # game/rpy/scripts/script.rpy:380
 translate vietnamese start_4927d55c:
@@ -1246,13 +1246,13 @@ translate vietnamese start_59ecd557_2:
 translate vietnamese start_e976c729:
 
     # "没有回答。"
-    "Không có tiếng trả lời."
+    "Em ấy không trả lời."
 
 # game/rpy/scripts/script.rpy:414
 translate vietnamese start_2568a038:
 
     # "她埋下了头，看不见脸上的表情。"
-    "Con bé cúi gằm mặt, tôi không nhìn thấy biểu cảm."
+    "Con bé cúi gằm mặt xuống, tôi không nhìn thấy biểu cảm."
 
 # game/rpy/scripts/script.rpy:415
 translate vietnamese start_39013253:
@@ -1300,7 +1300,7 @@ translate vietnamese start_7d128cdf:
 translate vietnamese start_37d520a9:
 
     # luxi "……我有我的打算。"
-    luxi "…Em tự có tính toán của em."
+    luxi "…Em tự có tính toán của riêng mình."
 
 # game/rpy/scripts/script.rpy:426
 translate vietnamese start_93880799:
@@ -1366,7 +1366,7 @@ translate vietnamese start_648d09e2:
 translate vietnamese start_2a342eab:
 
     # "这个场面……也太让人胃部不适了。"
-    "Khung cảnh này… làm người ta muốn đau dạ dày quá."
+    "Khung cảnh này… làm người ta buồn nôn quá đi."
 
 # game/rpy/scripts/script.rpy:458
 translate vietnamese start_d94f8645:
@@ -1384,13 +1384,13 @@ translate vietnamese start_c014cfce:
 translate vietnamese start_1847a930:
 
     # "可怖的视线，把我到嘴边的询问瞪回了肚子里。"
-    "Ánh mắt đáng sợ ấy trừng câu hỏi đã lên tới miệng tôi ngược trở vào bụng."
+    "Ánh mắt đáng sợ ấy khiến câu hỏi tôi định thốt ra phải nghẹn lại."
 
 # game/rpy/scripts/script.rpy:463
 translate vietnamese start_959e1f7a:
 
     # shuyu "……我去趟厕所。"
-    shuyu "…Chị đi vệ sinh chút."
+    shuyu "…C-Chị đi vệ sinh chút."
 
 # game/rpy/scripts/script.rpy:465
 translate vietnamese start_e3bc84ad:

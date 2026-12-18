@@ -592,7 +592,7 @@ translate vietnamese start_f0fe7636_2:
 translate vietnamese start_ba29014a:
 
     # "笔下的对象在浴室里上演着读者们应该会喜闻乐见的喜剧事件，有意无意的色气描写是必不可少的配餐……"
-    "Các nhân vật của tôi đang diễn một màn dở khóc dở cười trong phòng tắm mà độc giả hẳn sẽ khoái, và mấy đoạn tả gợi cảm nửa vô tình nửa cố ý là món ăn kèm không thể thiếu…"
+    "Các nhân vật của tôi đang diễn một màn dở khóc dở cười trong phòng tắm mà độc giả hẳn sẽ khoái, và mấy đoạn tả gợi cảm tinh tế là món ăn kèm không thể thiếu…"
 
 # game/rpy/scripts/script.rpy:225
 translate vietnamese start_d808ab9b:

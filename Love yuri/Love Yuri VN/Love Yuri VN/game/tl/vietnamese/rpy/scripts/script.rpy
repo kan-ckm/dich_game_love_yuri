@@ -1396,7 +1396,7 @@ translate vietnamese start_959e1f7a:
 translate vietnamese start_e3bc84ad:
 
     # "这种时候稍微给自己留点喘气的空间也没什么错，对吧？"
-    "Lúc như thế này, chừa cho mình chút khoảng thở cũng đâu có sai, đúng không?"
+    "Những lúc như thế này, chừa cho bản thân mình chút khoảng thở cũng đâu có sai, đúng không?"
 
 # game/rpy/scripts/script.rpy:475
 translate vietnamese start_45ba7079:

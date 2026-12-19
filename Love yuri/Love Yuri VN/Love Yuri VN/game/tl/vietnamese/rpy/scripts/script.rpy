@@ -1374,7 +1374,7 @@ translate vietnamese start_d94f8645:
     # shuyu "……那个，我说……"
     shuyu "…Này, chị nói…"
 
-# game/rpy/scripts/script.rpy:460làm 
+# game/rpy/scripts/script.rpy:460 
 translate vietnamese start_c014cfce:
 
     # luxi "………………"

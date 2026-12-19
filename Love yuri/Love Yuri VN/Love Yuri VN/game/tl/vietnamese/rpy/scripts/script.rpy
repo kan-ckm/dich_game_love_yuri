@@ -1374,7 +1374,7 @@ translate vietnamese start_d94f8645:
     # shuyu "……那个，我说……"
     shuyu "…Này, chị nói…"
 
-# game/rpy/scripts/script.rpy:460
+# game/rpy/scripts/script.rpy:460 
 translate vietnamese start_c014cfce:
 
     # luxi "………………"
@@ -1396,7 +1396,7 @@ translate vietnamese start_959e1f7a:
 translate vietnamese start_e3bc84ad:
 
     # "这种时候稍微给自己留点喘气的空间也没什么错，对吧？"
-    "Lúc như thế này, chừa cho mình chút khoảng thở cũng đâu có sai, đúng không?"
+    "Những lúc như thế này, chừa cho bản thân mình chút khoảng thở cũng đâu có sai, đúng không?"
 
 # game/rpy/scripts/script.rpy:475
 translate vietnamese start_45ba7079:
@@ -1498,13 +1498,13 @@ translate vietnamese start_ea4ac631:
 translate vietnamese start_04f1b400:
 
     # "我也无法挺起胸膛告诉他们我一直在写女孩子之间的擦边球恋爱故事来赚取生活费。"
-    "và tôi cũng không thể ưỡn ngực nói với họ rằng mình kiếm tiền sinh hoạt bằng cách viết truyện tình cảm mấp mé giữa các cô gái."
+    "và tôi cũng không thể ưỡn ngực tự hào nói với họ rằng mình kiếm tiền sinh hoạt bằng cách viết truyện tình cảm mấp mé giữa các cô gái."
 
 # game/rpy/scripts/script.rpy:499
 translate vietnamese start_83bd21af:
 
     # "所以我的笔名什么的，根本提都没有提起过。"
-    "Vì thế bút danh của tôi, tôi chưa từng nhắc tới bao giờ."
+    "Vì thế bút danh của tôi, tôi chưa từng được nhắc tới bao giờ."
 
 # game/rpy/scripts/script.rpy:500
 translate vietnamese start_3440164a:
@@ -1552,7 +1552,7 @@ translate vietnamese start_1106764b:
 translate vietnamese start_e83009b3:
 
     # luxi "终点网目前最火的百合作者……最近她的作品要改编成广播剧，还准备出周边……"
-    luxi "Tác giả yuri hot nhất trang Chung Điểm hiện giờ… dạo này truyện của cô ấy sắp được chuyển thể thành truyện audio, còn chuẩn bị ra merch nữa…"
+    luxi "Tác giả yuri hot nhất trang Chung Tiên hiện giờ… dạo này truyện của cô ấy sắp được chuyển thể thành truyện audio, còn chuẩn bị ra merch nữa…"
 
 # game/rpy/scripts/script.rpy:513
 translate vietnamese start_5486a3a8_1:
@@ -1570,25 +1570,25 @@ translate vietnamese start_e3587633:
 translate vietnamese start_53097fba:
 
     # "只不过来的时间有点太不凑巧了吧！"
-    "Có điều tới đúng lúc chẳng ra làm sao!"
+    "Chỉ có điều tới chẳng đúng lúc gì cả!"
 
 # game/rpy/scripts/script.rpy:516
 translate vietnamese start_d67e818b:
 
     # shuyu "听起来很厉害的样子！"
-    shuyu "Nghe có vẻ ghê gớm nhỉ!"
+    shuyu "Nghe có vẻ ấn tượng đấy nhỉ!"
 
 # game/rpy/scripts/script.rpy:517
 translate vietnamese start_fa05d589:
 
     # luxi "你没听说过她吗？"
-    luxi "Chị chưa nghe tên cô ấy à?"
+    luxi "Chị chưa nghe danh cô ấy à?"
 
 # game/rpy/scripts/script.rpy:518
 translate vietnamese start_21725061:
 
     # shuyu "像是这么厉害的人，我听过的话应该会有印象才对。"
-    shuyu "Người ghê gớm cỡ đó, nếu từng nghe qua chắc chị phải có ấn tượng chứ."
+    shuyu "Với một người như vậy, nếu từng nghe qua chắc chị phải có ấn tượng chứ."
 
 # game/rpy/scripts/script.rpy:521
 translate vietnamese start_712f56e1:
@@ -1636,7 +1636,7 @@ translate vietnamese start_8a298b44_1:
 translate vietnamese start_0d79dbc4:
 
     # "我对上鹿溪认真的眼神，心里有些发慌。"
-    "Bắt gặp ánh mắt nghiêm túc của Lu Xi, tôi bắt đầu cuống."
+    "Bắt gặp ánh mắt nghiêm túc của Lu Xi, tôi bắt đầu hơi cuống."
 
 # game/rpy/scripts/script.rpy:532
 translate vietnamese start_29d8ff36:
@@ -1858,7 +1858,7 @@ translate vietnamese start_8c3dc073:
 translate vietnamese start_a35a6f11:
 
     # shuyu "……你是怎么知道《双生》要改编成广播剧的？"
-    shuyu "…Sao em biết 《Song Sinh》 sắp được chuyển thể thành truyện audio?"
+    shuyu "…Sao mà em biết 《Song Sinh》 sắp được chuyển thể thành truyện audio?"
 
 # game/rpy/scripts/script.rpy:590
 translate vietnamese start_4e4ffc04:
@@ -1930,13 +1930,13 @@ translate vietnamese start_18dc9ff2:
 translate vietnamese start_5406bbb6:
 
     # shuyu "那我否认也没有意义了呀。"
-    shuyu "Vậy chị có chối cũng vô nghĩa thôi."
+    shuyu "Vậy bây giờ chị có chối cũng vô nghĩa thôi."
 
 # game/rpy/scripts/script.rpy:606
 translate vietnamese start_9987e54f:
 
     # "我耸了耸肩膀，放弃了这难看的最后挣扎。"
-    "Tôi nhún vai, bỏ cuộc giãy giụa cuối cùng khó coi này."
+    "Tôi nhún vai, bỏ cuộc trong sự giãy giụa cuối cùng khó coi này."
 
 # game/rpy/scripts/script.rpy:607
 translate vietnamese start_f0c68126:
@@ -1978,7 +1978,7 @@ translate vietnamese start_afed5395:
 translate vietnamese start_98b20ba3:
 
     # "在我的注视之下，她不情不愿地清了清嗓子，然后——"
-    "Dưới ánh mắt của tôi, con bé miễn cưỡng hắng giọng, rồi—"
+    "Dưới ánh mắt của tôi, con bé miễn cưỡng hắng giọng—"
 
 # game/rpy/scripts/script.rpy:615
 translate vietnamese start_89a8ee0c:
@@ -2026,7 +2026,7 @@ translate vietnamese start_d4dc5675:
 translate vietnamese start_cdb1c9db:
 
     # "当初看到配音表的时候倒还没什么感觉，以为在那个业界这属于比较常规的圈名。"
-    "Hồi xem danh sách lồng tiếng tôi cũng chẳng thấy gì, cứ tưởng trong giới đó đây là kiểu nghệ danh khá bình thường."
+    "Hồi xem danh sách lồng tiếng tôi cũng chẳng nghĩ gì nhiều, cứ tưởng trong giới đó đây là kiểu nghệ danh khá bình thường."
 
 # game/rpy/scripts/script.rpy:626
 translate vietnamese start_9a9926c9:
@@ -2080,7 +2080,7 @@ translate vietnamese start_fc4b0459:
 translate vietnamese start_e46a249d:
 
     # luxi "……究竟是哪里配得不好啊！？"
-    luxi "…Rốt cuộc em lồng dở chỗ nào hả!?"
+    luxi "…Rốt cuộc em lồng tiếng dở chỗ nào hả!?"
 
 # game/rpy/scripts/script.rpy:638
 translate vietnamese start_c9165e1c:
@@ -2236,7 +2236,7 @@ translate vietnamese start_4c394f08:
 translate vietnamese start_0c7fb90d:
 
     # "我适时地没有继续往下问什么，话题也在这暂时告一段落。"
-    "Tôi biết ý không hỏi thêm, câu chuyện tạm dừng ở đó."
+    "Tôi biết ý đành không hỏi gì thêm, câu chuyện tạm dừng ở đó."
 
 # game/rpy/scripts/script.rpy:674
 translate vietnamese start_fe7f2cb4:
@@ -2344,7 +2344,7 @@ translate vietnamese start_7043a49d:
 translate vietnamese start_1b187145:
 
     # "但说不定对她来说这样也已经是太过于刺激了？"
-    "nhưng biết đâu với con bé như vậy cũng đã quá kích thích rồi?"
+    "nhưng biết đâu với con bé như vậy cũng đã là quá kích thích rồi?"
 
 # game/rpy/scripts/script.rpy:711
 translate vietnamese start_72a7ecee:

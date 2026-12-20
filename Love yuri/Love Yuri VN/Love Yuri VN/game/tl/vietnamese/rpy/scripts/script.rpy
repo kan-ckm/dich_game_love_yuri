@@ -2530,7 +2530,7 @@ translate vietnamese start_d712c23c:
 translate vietnamese start_aa59d740:
 
     # "无论是多少赞美的留言，只是隔着屏幕的话，我还算习惯。"
-    "Bình luận khen ngợi nhiều đến đâu, chỉ cần cách một màn hình thì tôi còn quen."
+    "Dù nhận được bao nhiêu bình luận khen ngợi đi nữa, chỉ cần là cách qua một cái màn hình thì tôi cũng tạm quen rồi."
 
 # game/rpy/scripts/script.rpy:750
 translate vietnamese start_d537b433:

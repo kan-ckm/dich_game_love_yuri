@@ -2524,7 +2524,7 @@ translate vietnamese start_9557beb4:
 translate vietnamese start_d712c23c:
 
     # "身为网络作家的我，其实很少面对当面的夸奖。"
-    "Là một tác giả mạng, thật ra tôi rất ít khi được khen trực tiếp."
+    "Là một tác giả online, thật ra tôi rất ít khi được khen trực tiếp."
 
 # game/rpy/scripts/script.rpy:749
 translate vietnamese start_aa59d740:

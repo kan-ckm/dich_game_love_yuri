@@ -2614,7 +2614,7 @@ translate vietnamese start_660d7b96:
 translate vietnamese start_0586adc0:
 
     # shuyu "……那肯定是因为百合文最近数据比较好啊。"
-    shuyu "Thì... là vì dạo này truyện yuri đang được đánh giá tích cực rồi."
+    shuyu "Thì… là vì dạo này truyện yuri đang được đánh giá tích cực rồi."
 
 # game/rpy/scripts/script.rpy:766
 translate vietnamese start_fc611700:

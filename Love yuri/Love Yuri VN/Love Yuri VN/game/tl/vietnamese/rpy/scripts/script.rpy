@@ -328,7 +328,7 @@ translate vietnamese start_85e2429c:
 translate vietnamese start_a4e352ff:
 
     # "看着理所当然一丝不挂的妹妹，我只好强装镇定地先从浴缸里站起来。"
-    "Nhìn đứa em gái đương nhiên chẳng mảnh vải che thân, tôi đành gồng mình tỏ ra bình tĩnh, đứng dậy khỏi bồn trước."
+    "Nhìn đứa em gái chẳng mảnh vải che thân, tôi đành cố mình tỏ ra bình tĩnh, đứng dậy khỏi bồn tắm."
 
 # game/rpy/scripts/script.rpy:157
 translate vietnamese start_8a5fe9cb:

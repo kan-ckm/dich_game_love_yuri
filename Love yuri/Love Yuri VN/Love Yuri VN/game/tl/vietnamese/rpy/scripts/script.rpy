@@ -262,7 +262,7 @@ translate vietnamese start_cf81d939:
 translate vietnamese start_f36053c3:
 
     # "唇齿间不禁漏出了舒服的叹息。"
-    "Một tiếng thở dài khoan khoái bất giác thoát ra khỏi môi."
+    "Một tiếng thở dài bất giác thoát ra khỏi môi."
 
 # game/rpy/scripts/script.rpy:134
 translate vietnamese start_f14523d8:

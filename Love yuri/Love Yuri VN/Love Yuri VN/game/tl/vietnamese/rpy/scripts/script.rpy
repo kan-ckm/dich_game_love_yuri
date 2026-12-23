@@ -1522,7 +1522,7 @@ translate vietnamese start_5feea520:
 translate vietnamese start_316ae162:
 
     # "我发出了干巴巴的笑声，像是甩着尾巴挣扎的咸鱼。"
-    "Tôi bật ra tràng cười khô khốc, như con cá khô đang quẫy đuôi giãy giụa."
+    "Tôi bật ra tràng cười gương gạo, như con cá mắc cạn đang quẫy đuôi giãy giụa."
 
 # game/rpy/scripts/script.rpy:506
 translate vietnamese start_2cfeda87:

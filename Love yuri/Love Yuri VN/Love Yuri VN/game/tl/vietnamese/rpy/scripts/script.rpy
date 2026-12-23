@@ -358,7 +358,7 @@ translate vietnamese start_c25a9013:
 translate vietnamese start_4ff82a21:
 
     # luxi "……呼，难怪外面没看见……"
-    luxi "…Ra vậy, hèn gì ở ngoài không thấy…"
+    luxi "…Ra vậy, thảo nào ở ngoài không thấy…"
 
 # game/rpy/scripts/script.rpy:162
 translate vietnamese start_55e718b7:

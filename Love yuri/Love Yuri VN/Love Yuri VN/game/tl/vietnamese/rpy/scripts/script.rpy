@@ -322,7 +322,7 @@ translate vietnamese start_da02d048:
 translate vietnamese start_85e2429c:
 
     # "——虽然是有想过要主动增加彼此的好感度，但是直接就这样坦诚相见未免也太快了点？"
-    "—Tôi cũng có tính cày độ hảo cảm với con bé, nhưng tới mức “chẳng còn gì che đậy” với nhau ngay thế này thì có nhanh quá không?"
+    "—Tôi cũng định chủ động xây dựng mối quan hệ với con bé, nhưng cái kiểu gặp nhau ngay thế này thì có nhanh quá không?"
 
 # game/rpy/scripts/script.rpy:155
 translate vietnamese start_a4e352ff:

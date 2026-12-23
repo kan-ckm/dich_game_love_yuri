@@ -316,7 +316,7 @@ translate vietnamese start_d0c67180:
 translate vietnamese start_da02d048:
 
     # "维持着拉开门的姿势，她的表情看起来完全僵住了。"
-    "Con bé vẫn đứng nguyên tư thế mở cửa, biểu cảm cứng đờ."
+    "Con bé vẫn giữ nguyên tư thế mở cửa, biểu cảm cứng đờ."
 
 # game/rpy/scripts/script.rpy:153
 translate vietnamese start_85e2429c:

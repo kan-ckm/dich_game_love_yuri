@@ -1516,7 +1516,7 @@ translate vietnamese start_3440164a:
 translate vietnamese start_5feea520:
 
     # shuyu "是、是没听过的名字呢，是不是寄错了啊哈哈哈哈哈。"
-    shuyu "C-cái tên lạ hoắc nhỉ, chắc gửi nhầm rồi ha ha ha ha ha."
+    shuyu "C-cái tên lạ nhỉ, chắc gửi nhầm rồi ha ha ha ha ha."
 
 # game/rpy/scripts/script.rpy:505
 translate vietnamese start_316ae162:

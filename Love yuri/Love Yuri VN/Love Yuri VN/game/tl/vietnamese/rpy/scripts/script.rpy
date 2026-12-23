@@ -1540,7 +1540,7 @@ translate vietnamese start_ab888ca0:
 translate vietnamese start_9b090d87:
 
     # "我艰难地抬起头，难以置信地望向她。"
-    "Tôi khó nhọc ngẩng đầu lên, sững sờ nhìn con bé."
+    "Tôi khó khăn ngẩng đầu lên, sững sờ nhìn con bé."
 
 # game/rpy/scripts/script.rpy:510
 translate vietnamese start_1106764b:

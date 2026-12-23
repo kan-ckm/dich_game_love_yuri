@@ -3130,7 +3130,7 @@ translate vietnamese start_f0fe7636_11:
 translate vietnamese start_bb5c968f:
 
     # "我拍了拍自己的脸，接着点开跟责编的聊天框。"
-    "Tôi vỗ vỗ mặt mình, rồi mở khung chat với chị biên tập."
+    "Tôi vỗ vào mặt mình, rồi mở khung chat với chị biên tập."
 
 # game/rpy/scripts/script.rpy:893
 translate vietnamese start_300532b1:

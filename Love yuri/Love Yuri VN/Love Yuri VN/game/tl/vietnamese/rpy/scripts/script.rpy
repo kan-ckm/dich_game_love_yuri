@@ -2644,7 +2644,7 @@ translate vietnamese start_11ef2c79:
 translate vietnamese start_8ec9b433:
 
     # shuyu "比起这个……"
-    shuyu "Thay vì chuyện đó…"
+    shuyu "Dù sao thì…"
 
 # game/rpy/scripts/script.rpy:773
 translate vietnamese start_7ee91c58:

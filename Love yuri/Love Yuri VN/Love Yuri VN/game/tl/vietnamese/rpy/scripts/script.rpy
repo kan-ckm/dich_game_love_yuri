@@ -262,19 +262,19 @@ translate vietnamese start_cf81d939:
 translate vietnamese start_f36053c3:
 
     # "唇齿间不禁漏出了舒服的叹息。"
-    "Một tiếng thở dài khoan khoái bất giác thoát ra khỏi môi."
+    "Một tiếng thở dài bất giác thoát ra khỏi môi."
 
 # game/rpy/scripts/script.rpy:134
 translate vietnamese start_f14523d8:
 
     # "氤氲的水汽模糊了眼前的景象，浴室内的世界变成了边缘混淆的色块，如同泼洒开的水彩颜料一样斑驳。"
-    "Hơi nước mờ mịt làm nhòe cảnh vật trước mắt, cả phòng tắm hóa thành những mảng màu nhòe viền, loang lổ như màu nước bị hắt tung."
+    "Hơi nước mờ mịt làm nhòe cảnh vật trước mắt, cả phòng tắm hóa thành những mảng màu nhòe viền, loang lổ như màu nước bị hất tung."
 
 # game/rpy/scripts/script.rpy:135
 translate vietnamese start_e6d8f059:
 
     # "随着慢腾腾上升的水汽，思绪也跟着发散。"
-    "Hơi nước lững lờ bốc lên, dòng suy nghĩ cũng theo đó mà tản mát."
+    "Hơi nước từ từ bốc lên, dòng suy nghĩ cũng theo đó mà trôi đi."
 
 # game/rpy/scripts/script.rpy:136
 translate vietnamese start_6d37306f:
@@ -316,19 +316,19 @@ translate vietnamese start_d0c67180:
 translate vietnamese start_da02d048:
 
     # "维持着拉开门的姿势，她的表情看起来完全僵住了。"
-    "Con bé vẫn đứng nguyên tư thế mở cửa, biểu cảm cứng đờ."
+    "Con bé vẫn giữ nguyên tư thế mở cửa, biểu cảm cứng đờ."
 
 # game/rpy/scripts/script.rpy:153
 translate vietnamese start_85e2429c:
 
     # "——虽然是有想过要主动增加彼此的好感度，但是直接就这样坦诚相见未免也太快了点？"
-    "—Tôi cũng có tính cày độ hảo cảm với con bé, nhưng tới mức “chẳng còn gì che đậy” với nhau ngay thế này thì có nhanh quá không?"
+    "—Tôi cũng định chủ động xây dựng mối quan hệ với con bé, nhưng cái kiểu gặp nhau ngay thế này thì có nhanh quá không?"
 
 # game/rpy/scripts/script.rpy:155
 translate vietnamese start_a4e352ff:
 
     # "看着理所当然一丝不挂的妹妹，我只好强装镇定地先从浴缸里站起来。"
-    "Nhìn đứa em gái đương nhiên chẳng mảnh vải che thân, tôi đành gồng mình tỏ ra bình tĩnh, đứng dậy khỏi bồn trước."
+    "Nhìn đứa em gái chẳng mảnh vải che thân, tôi đành cố mình tỏ ra bình tĩnh, đứng dậy khỏi bồn tắm."
 
 # game/rpy/scripts/script.rpy:157
 translate vietnamese start_8a5fe9cb:
@@ -358,7 +358,7 @@ translate vietnamese start_c25a9013:
 translate vietnamese start_4ff82a21:
 
     # luxi "……呼，难怪外面没看见……"
-    luxi "…Ra vậy, hèn gì ở ngoài không thấy…"
+    luxi "…Ra vậy, thảo nào ở ngoài không thấy…"
 
 # game/rpy/scripts/script.rpy:162
 translate vietnamese start_55e718b7:
@@ -1516,13 +1516,13 @@ translate vietnamese start_3440164a:
 translate vietnamese start_5feea520:
 
     # shuyu "是、是没听过的名字呢，是不是寄错了啊哈哈哈哈哈。"
-    shuyu "C-cái tên lạ hoắc nhỉ, chắc gửi nhầm rồi ha ha ha ha ha."
+    shuyu "C-cái tên lạ nhỉ, chắc gửi nhầm rồi ha ha ha ha ha."
 
 # game/rpy/scripts/script.rpy:505
 translate vietnamese start_316ae162:
 
     # "我发出了干巴巴的笑声，像是甩着尾巴挣扎的咸鱼。"
-    "Tôi bật ra tràng cười khô khốc, như con cá khô đang quẫy đuôi giãy giụa."
+    "Tôi bật ra tràng cười gương gạo, như con cá mắc cạn đang quẫy đuôi giãy giụa."
 
 # game/rpy/scripts/script.rpy:506
 translate vietnamese start_2cfeda87:
@@ -1540,7 +1540,7 @@ translate vietnamese start_ab888ca0:
 translate vietnamese start_9b090d87:
 
     # "我艰难地抬起头，难以置信地望向她。"
-    "Tôi khó nhọc ngẩng đầu lên, sững sờ nhìn con bé."
+    "Tôi khó khăn ngẩng đầu lên, sững sờ nhìn con bé."
 
 # game/rpy/scripts/script.rpy:510
 translate vietnamese start_1106764b:
@@ -2524,13 +2524,13 @@ translate vietnamese start_9557beb4:
 translate vietnamese start_d712c23c:
 
     # "身为网络作家的我，其实很少面对当面的夸奖。"
-    "Là một tác giả mạng, thật ra tôi rất ít khi được khen trực tiếp."
+    "Là một tác giả online, thật ra tôi rất ít khi được khen trực tiếp."
 
 # game/rpy/scripts/script.rpy:749
 translate vietnamese start_aa59d740:
 
     # "无论是多少赞美的留言，只是隔着屏幕的话，我还算习惯。"
-    "Bình luận khen ngợi nhiều đến đâu, chỉ cần cách một màn hình thì tôi còn quen."
+    "Dù nhận được bao nhiêu bình luận khen ngợi đi nữa, chỉ cần là cách qua một cái màn hình thì tôi cũng tạm quen rồi."
 
 # game/rpy/scripts/script.rpy:750
 translate vietnamese start_d537b433:
@@ -2596,7 +2596,7 @@ translate vietnamese start_cd85a4c5:
 translate vietnamese start_5893dafd:
 
     # luxi "……这还是没有刻意的结果吗……"
-    luxi "…Thế này mà còn là không cố ý…"
+    luxi "…Thế này mà còn là không cố ý à…"
 
 # game/rpy/scripts/script.rpy:763
 translate vietnamese start_ce4e8229:
@@ -2614,7 +2614,7 @@ translate vietnamese start_660d7b96:
 translate vietnamese start_0586adc0:
 
     # shuyu "……那肯定是因为百合文最近数据比较好啊。"
-    shuyu "…Thì đương nhiên là vì dạo này truyện yuri số liệu tốt rồi."
+    shuyu "Thì… là vì dạo này truyện yuri đang được đánh giá tích cực rồi."
 
 # game/rpy/scripts/script.rpy:766
 translate vietnamese start_fc611700:
@@ -2644,7 +2644,7 @@ translate vietnamese start_11ef2c79:
 translate vietnamese start_8ec9b433:
 
     # shuyu "比起这个……"
-    shuyu "Thay vì chuyện đó…"
+    shuyu "Dù sao thì…"
 
 # game/rpy/scripts/script.rpy:773
 translate vietnamese start_7ee91c58:

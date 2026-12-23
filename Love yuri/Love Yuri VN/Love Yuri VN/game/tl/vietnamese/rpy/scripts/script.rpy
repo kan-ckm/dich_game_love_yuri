@@ -2692,7 +2692,7 @@ translate vietnamese start_2e61b62b:
 translate vietnamese start_70b0c3b5:
 
     # luxi "当、当然没有忘记啊！"
-    luxi "Đ-đương nhiên là không quên!"
+    luxi "Đ-đương nhiên là không quên rồi!"
 
 # game/rpy/scripts/script.rpy:785
 translate vietnamese start_84c5f566:
@@ -2896,7 +2896,7 @@ translate vietnamese start_acb71276:
 translate vietnamese start_fbdbf43a:
 
     # shuyu "别叫我老师。"
-    shuyu "Đừng gọi chị là tác giả."
+    shuyu "Đừng gọi chị là tác giả mà."
 
 # game/rpy/scripts/script.rpy:832
 translate vietnamese start_0bae8fc9:

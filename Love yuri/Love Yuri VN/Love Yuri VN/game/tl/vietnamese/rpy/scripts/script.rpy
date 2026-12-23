@@ -268,13 +268,13 @@ translate vietnamese start_f36053c3:
 translate vietnamese start_f14523d8:
 
     # "氤氲的水汽模糊了眼前的景象，浴室内的世界变成了边缘混淆的色块，如同泼洒开的水彩颜料一样斑驳。"
-    "Hơi nước mờ mịt làm nhòe cảnh vật trước mắt, cả phòng tắm hóa thành những mảng màu nhòe viền, loang lổ như màu nước bị hắt tung."
+    "Hơi nước mờ mịt làm nhòe cảnh vật trước mắt, cả phòng tắm hóa thành những mảng màu nhòe viền, loang lổ như màu nước bị hất tung."
 
 # game/rpy/scripts/script.rpy:135
 translate vietnamese start_e6d8f059:
 
     # "随着慢腾腾上升的水汽，思绪也跟着发散。"
-    "Hơi nước lững lờ bốc lên, dòng suy nghĩ cũng theo đó mà tản mát."
+    "Hơi nước từ từ bốc lên, dòng suy nghĩ cũng theo đó mà trôi đi."
 
 # game/rpy/scripts/script.rpy:136
 translate vietnamese start_6d37306f:

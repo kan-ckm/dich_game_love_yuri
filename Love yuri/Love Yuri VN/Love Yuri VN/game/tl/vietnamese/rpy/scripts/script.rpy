@@ -2596,7 +2596,7 @@ translate vietnamese start_cd85a4c5:
 translate vietnamese start_5893dafd:
 
     # luxi "……这还是没有刻意的结果吗……"
-    luxi "…Thế này mà còn là không cố ý…"
+    luxi "…Thế này mà còn là không cố ý à…"
 
 # game/rpy/scripts/script.rpy:763
 translate vietnamese start_ce4e8229:

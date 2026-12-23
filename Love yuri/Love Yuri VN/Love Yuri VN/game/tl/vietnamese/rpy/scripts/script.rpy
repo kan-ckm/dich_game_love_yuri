@@ -2962,7 +2962,7 @@ translate vietnamese start_c0933372:
 translate vietnamese start_07dcda8e:
 
     # luxi "……那我也没什么见不得人的。"
-    luxi "…Vậy thì em cũng chẳng có gì phải xấu hổ."
+    luxi "…Vậy thì em cũng chẳng có gì phải xấu hổ cả."
 
 # game/rpy/scripts/script.rpy:845
 translate vietnamese start_ff9c043a:

@@ -3238,7 +3238,7 @@ translate vietnamese start_ec9dd858:
 translate vietnamese start_f61f43f0:
 
     # shuyu "唔！"
-    shuyu "Ư!"
+    shuyu "Ừm!"
 
 # game/rpy/scripts/script.rpy:930
 translate vietnamese start_cfb660fa:

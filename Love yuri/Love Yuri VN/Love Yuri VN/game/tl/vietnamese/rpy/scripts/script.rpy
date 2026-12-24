@@ -2692,7 +2692,7 @@ translate vietnamese start_2e61b62b:
 translate vietnamese start_70b0c3b5:
 
     # luxi "当、当然没有忘记啊！"
-    luxi "Đ-đương nhiên là không quên!"
+    luxi "Đ-đương nhiên là không quên rồi!"
 
 # game/rpy/scripts/script.rpy:785
 translate vietnamese start_84c5f566:
@@ -2896,7 +2896,7 @@ translate vietnamese start_acb71276:
 translate vietnamese start_fbdbf43a:
 
     # shuyu "别叫我老师。"
-    shuyu "Đừng gọi chị là tác giả."
+    shuyu "Đừng gọi chị là tác giả mà."
 
 # game/rpy/scripts/script.rpy:832
 translate vietnamese start_0bae8fc9:
@@ -2962,7 +2962,7 @@ translate vietnamese start_c0933372:
 translate vietnamese start_07dcda8e:
 
     # luxi "……那我也没什么见不得人的。"
-    luxi "…Vậy thì em cũng chẳng có gì phải xấu hổ."
+    luxi "…Vậy thì em cũng chẳng có gì phải xấu hổ cả."
 
 # game/rpy/scripts/script.rpy:845
 translate vietnamese start_ff9c043a:
@@ -3130,7 +3130,7 @@ translate vietnamese start_f0fe7636_11:
 translate vietnamese start_bb5c968f:
 
     # "我拍了拍自己的脸，接着点开跟责编的聊天框。"
-    "Tôi vỗ vỗ mặt mình, rồi mở khung chat với chị biên tập."
+    "Tôi vỗ vào mặt mình, rồi mở khung chat với chị biên tập."
 
 # game/rpy/scripts/script.rpy:893
 translate vietnamese start_300532b1:

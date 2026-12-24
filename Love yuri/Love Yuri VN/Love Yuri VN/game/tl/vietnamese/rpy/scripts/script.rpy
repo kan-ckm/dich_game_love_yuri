@@ -3244,7 +3244,7 @@ translate vietnamese start_f61f43f0:
 translate vietnamese start_cfb660fa:
 
     # "是我表现得太过于明显了吗？"
-    "Tôi để lộ rõ quá à?"
+    "Mình để lộ rõ quá à?"
 
 # game/rpy/scripts/script.rpy:931
 translate vietnamese start_df5eb704:

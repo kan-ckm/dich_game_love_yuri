@@ -3448,7 +3448,7 @@ translate vietnamese start_d246ca35:
 translate vietnamese start_4e484567:
 
     # luxi "我想说，“没有经验”或许确实是答案呢？"
-    luxi "Em muốn nói, có khi “không có kinh nghiệm” đúng là đáp án thật thì sao?"
+    luxi "Ý em muốn nói là, có khi “không có kinh nghiệm” đúng là đáp án thật thì sao?"
 
 # game/rpy/scripts/script.rpy:975
 translate vietnamese start_2382af85:

@@ -3538,7 +3538,7 @@ translate vietnamese start_87d5b3e8:
 translate vietnamese start_acdf5c68:
 
     # luxi "这么说来，还有些害羞呢。"
-    luxi "Nói vậy thì cũng hơi ngại thật."
+    luxi "Nói vậy thì đúng là cũng hơi ngại thật."
 
 # game/rpy/scripts/script.rpy:995
 translate vietnamese start_d84701da:

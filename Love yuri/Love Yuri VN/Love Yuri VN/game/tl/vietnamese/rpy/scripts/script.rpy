@@ -3340,13 +3340,13 @@ translate vietnamese start_56d11002:
 translate vietnamese start_80ec2533:
 
     # "我，作为一名写恋爱题材小说的写手，并没有谈过恋爱。"
-    "Tôi, một người viết truyện tình cảm, chưa từng yêu ai."
+    "Tôi, một người viết truyện hẹn hò, chưa từng yêu ai."
 
 # game/rpy/scripts/script.rpy:951
 translate vietnamese start_e5e7f2de:
 
     # "也就是说，相关经验是零。"
-    "Nói cách khác, kinh nghiệm liên quan bằng không."
+    "Nói cách khác, kinh nghiệm trong chuyện này bằng không."
 
 # game/rpy/scripts/script.rpy:952
 translate vietnamese start_4157e91c:

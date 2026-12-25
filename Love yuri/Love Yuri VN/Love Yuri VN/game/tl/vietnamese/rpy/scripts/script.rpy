@@ -3472,7 +3472,7 @@ translate vietnamese start_f0fe7636_12:
 translate vietnamese start_c6a90a84:
 
     # "我按捺住不知为何忽然开始小鹿乱撞的心，不再去看她的眼睛。"
-    "Tôi đè nén trái tim chẳng hiểu sao bỗng như có nai con chạy loạn, không nhìn vào mắt con bé nữa."
+    "Tôi đè nén trái tim chẳng hiểu sao cứ như như có nai con chạy loạn, không nhìn vào mắt con bé được nữa."
 
 # game/rpy/scripts/script.rpy:981
 translate vietnamese start_264a7dc9:

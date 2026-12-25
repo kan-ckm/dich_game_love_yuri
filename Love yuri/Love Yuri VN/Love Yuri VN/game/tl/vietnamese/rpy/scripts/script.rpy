@@ -3598,7 +3598,7 @@ translate vietnamese start_fa149127:
 translate vietnamese start_ac963b78:
 
     # shuyu "……所以，你刚才说的“搭戏”具体是指什么？"
-    shuyu "…Vậy “đọc thoại cùng” em vừa nói cụ thể là sao?"
+    shuyu "…Vậy, ý em là sao khi nói “đọc thoại cùng”?"
 
 # game/rpy/scripts/script.rpy:1009
 translate vietnamese start_da504a92:

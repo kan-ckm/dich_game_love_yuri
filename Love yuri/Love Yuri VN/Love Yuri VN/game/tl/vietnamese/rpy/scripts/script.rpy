@@ -3622,7 +3622,7 @@ translate vietnamese start_791c1790:
 translate vietnamese start_e4081357:
 
     # "——听起来比让我给试音提意见还要扯。"
-    "—Nghe còn vô lý hơn cả việc bắt tôi góp ý thử giọng."
+    "—Nghe còn nực cười hơn cả việc bắt tôi góp ý thử giọng."
 
 # game/rpy/scripts/script.rpy:1015
 translate vietnamese start_300b4446:

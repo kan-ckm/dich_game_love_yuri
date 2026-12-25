@@ -3376,7 +3376,7 @@ translate vietnamese start_eb7d6c17:
 translate vietnamese start_e99ae1ad:
 
     # shuyu "……我说过了，只是因为百合卖得好而已！"
-    shuyu "…Chị nói rồi, chỉ vì yuri bán chạy thôi!"
+    shuyu "…Chị nói rồi, chỉ vì truyện yuri bán chạy thôi!"
 
 # game/rpy/scripts/script.rpy:958
 translate vietnamese start_cf077747:

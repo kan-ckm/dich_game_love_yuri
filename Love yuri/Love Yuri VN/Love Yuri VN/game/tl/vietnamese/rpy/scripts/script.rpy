@@ -3532,7 +3532,7 @@ translate vietnamese start_01fdc5b5:
 translate vietnamese start_87d5b3e8:
 
     # "她小小地愣了一下，旋即露出了有些不好意思的表情。"
-    "Con bé hơi sững lại, rồi lập tức lộ vẻ ngượng ngùng."
+    "Con bé sững lại, rồi lập tức lộ vẻ ngượng ngùng."
 
 # game/rpy/scripts/script.rpy:994
 translate vietnamese start_acdf5c68:

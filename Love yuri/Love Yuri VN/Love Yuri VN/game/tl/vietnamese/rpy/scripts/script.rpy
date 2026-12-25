@@ -3310,7 +3310,7 @@ translate vietnamese start_2fdb8215:
 translate vietnamese start_39b09dbc:
 
     # luxi "干、干嘛啦！没谈过恋爱就不能给恋爱游戏配音了吗？！"
-    luxi "L-làm gì chứ! Chưa yêu bao giờ thì không được lồng tiếng game tình cảm à?!"
+    luxi "L-làm gì chứ! Chưa yêu bao giờ thì không được lồng tiếng game hẹn hò à?!"
 
 # game/rpy/scripts/script.rpy:943
 translate vietnamese start_4057c1e6:

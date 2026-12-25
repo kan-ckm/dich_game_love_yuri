@@ -3304,7 +3304,7 @@ translate vietnamese start_f7c1b0f0:
 translate vietnamese start_2fdb8215:
 
     # shuyu "……我看你的履历，好像配了不少恋爱游戏呢？"
-    shuyu "…Chị xem lý lịch của em, hình như em lồng tiếng cho khá nhiều game tình cảm mà?"
+    shuyu "…Chị xem lý lịch của em, hình như em lồng tiếng cho khá nhiều game hẹn hò mà?"
 
 # game/rpy/scripts/script.rpy:942
 translate vietnamese start_39b09dbc:

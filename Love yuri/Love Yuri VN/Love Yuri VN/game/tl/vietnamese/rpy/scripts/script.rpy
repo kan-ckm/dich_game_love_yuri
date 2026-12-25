@@ -3166,7 +3166,7 @@ translate vietnamese start_4fafa6b9:
 translate vietnamese start_f3f81d5b:
 
     # "在所谓“大人的世界”里，等待的耐心通常少之又少。"
-    "Trong cái gọi là “thế giới người lớn”, chẳng mấy ai đủ kiên nhẫn mà chờ đợi."
+    "Trong cái gọi là “thế giới của người lớn”, chẳng mấy ai đủ kiên nhẫn mà chờ đợi."
 
 # game/rpy/scripts/script.rpy:900
 translate vietnamese start_4697049e:
@@ -3238,13 +3238,13 @@ translate vietnamese start_ec9dd858:
 translate vietnamese start_f61f43f0:
 
     # shuyu "唔！"
-    shuyu "Ư!"
+    shuyu "Ừm!"
 
 # game/rpy/scripts/script.rpy:930
 translate vietnamese start_cfb660fa:
 
     # "是我表现得太过于明显了吗？"
-    "Tôi để lộ rõ quá à?"
+    "Mình để lộ rõ quá à?"
 
 # game/rpy/scripts/script.rpy:931
 translate vietnamese start_df5eb704:

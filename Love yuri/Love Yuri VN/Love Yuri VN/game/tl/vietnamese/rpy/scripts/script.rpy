@@ -3460,7 +3460,7 @@ translate vietnamese start_2382af85:
 translate vietnamese start_e38642be:
 
     # "湿润的视线与先前刚认识时的冷淡简直判若两人。"
-    "Ánh nhìn ướt át ấy khác hẳn vẻ lạnh nhạt hồi mới quen, cứ như hai người khác nhau."
+    "Ánh nhìn mong đợi ấy khác hẳn vẻ lạnh nhạt hồi mới quen, cứ như hai người khác nhau."
 
 # game/rpy/scripts/script.rpy:977
 translate vietnamese start_f0fe7636_12:

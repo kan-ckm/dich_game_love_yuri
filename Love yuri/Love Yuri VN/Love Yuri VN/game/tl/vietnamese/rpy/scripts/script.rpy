@@ -3442,7 +3442,7 @@ translate vietnamese start_cab5295a:
 translate vietnamese start_d246ca35:
 
     # shuyu "……你想说什么？"
-    shuyu "…Em muốn nói gì?"
+    shuyu "…Em muốn nói gì vậy?"
 
 # game/rpy/scripts/script.rpy:972
 translate vietnamese start_4e484567:

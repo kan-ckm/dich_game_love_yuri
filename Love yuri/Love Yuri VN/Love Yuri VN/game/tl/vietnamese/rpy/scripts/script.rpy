@@ -3592,7 +3592,7 @@ translate vietnamese start_45292dd0:
 translate vietnamese start_fa149127:
 
     # "她像是恶作剧成功的小恶魔一样凑过来窥探我的表情，我不动声色地扭过了头。"
-    "Con bé sán lại dò xét nét mặt tôi như một tiểu ác ma vừa chơi khăm thành công, tôi tỉnh bơ quay mặt đi."
+    "Con bé sán lại dò xét nét mặt tôi như một tiểu ác ma vừa chơi khăm thành công, tôi mặt tỉnh bơ quay mặt đi."
 
 # game/rpy/scripts/script.rpy:1008
 translate vietnamese start_ac963b78:

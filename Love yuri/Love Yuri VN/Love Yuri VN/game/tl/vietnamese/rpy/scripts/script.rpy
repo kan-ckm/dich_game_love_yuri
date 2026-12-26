@@ -3304,13 +3304,13 @@ translate vietnamese start_f7c1b0f0:
 translate vietnamese start_2fdb8215:
 
     # shuyu "……我看你的履历，好像配了不少恋爱游戏呢？"
-    shuyu "…Chị xem lý lịch của em, hình như em lồng tiếng cho khá nhiều game tình cảm mà?"
+    shuyu "…Chị xem lý lịch của em, hình như em lồng tiếng cho khá nhiều game hẹn hò mà?"
 
 # game/rpy/scripts/script.rpy:942
 translate vietnamese start_39b09dbc:
 
     # luxi "干、干嘛啦！没谈过恋爱就不能给恋爱游戏配音了吗？！"
-    luxi "L-làm gì chứ! Chưa yêu bao giờ thì không được lồng tiếng game tình cảm à?!"
+    luxi "L-làm gì chứ! Chưa yêu bao giờ thì không được lồng tiếng game hẹn hò à?!"
 
 # game/rpy/scripts/script.rpy:943
 translate vietnamese start_4057c1e6:
@@ -3340,13 +3340,13 @@ translate vietnamese start_56d11002:
 translate vietnamese start_80ec2533:
 
     # "我，作为一名写恋爱题材小说的写手，并没有谈过恋爱。"
-    "Tôi, một người viết truyện tình cảm, chưa từng yêu ai."
+    "Tôi, một người viết truyện hẹn hò, chưa từng yêu ai."
 
 # game/rpy/scripts/script.rpy:951
 translate vietnamese start_e5e7f2de:
 
     # "也就是说，相关经验是零。"
-    "Nói cách khác, kinh nghiệm liên quan bằng không."
+    "Nói cách khác, kinh nghiệm trong chuyện này bằng không."
 
 # game/rpy/scripts/script.rpy:952
 translate vietnamese start_4157e91c:
@@ -3376,7 +3376,7 @@ translate vietnamese start_eb7d6c17:
 translate vietnamese start_e99ae1ad:
 
     # shuyu "……我说过了，只是因为百合卖得好而已！"
-    shuyu "…Chị nói rồi, chỉ vì yuri bán chạy thôi!"
+    shuyu "…Chị nói rồi, chỉ vì truyện yuri bán chạy thôi!"
 
 # game/rpy/scripts/script.rpy:958
 translate vietnamese start_cf077747:
@@ -3442,13 +3442,13 @@ translate vietnamese start_cab5295a:
 translate vietnamese start_d246ca35:
 
     # shuyu "……你想说什么？"
-    shuyu "…Em muốn nói gì?"
+    shuyu "…Em muốn nói gì vậy?"
 
 # game/rpy/scripts/script.rpy:972
 translate vietnamese start_4e484567:
 
     # luxi "我想说，“没有经验”或许确实是答案呢？"
-    luxi "Em muốn nói, có khi “không có kinh nghiệm” đúng là đáp án thật thì sao?"
+    luxi "Ý em muốn nói là, có khi “không có kinh nghiệm” đúng là đáp án thật thì sao?"
 
 # game/rpy/scripts/script.rpy:975
 translate vietnamese start_2382af85:
@@ -3460,7 +3460,7 @@ translate vietnamese start_2382af85:
 translate vietnamese start_e38642be:
 
     # "湿润的视线与先前刚认识时的冷淡简直判若两人。"
-    "Ánh nhìn ướt át ấy khác hẳn vẻ lạnh nhạt hồi mới quen, cứ như hai người khác nhau."
+    "Ánh nhìn mong đợi ấy khác hẳn vẻ lạnh nhạt hồi mới quen, cứ như hai người khác nhau."
 
 # game/rpy/scripts/script.rpy:977
 translate vietnamese start_f0fe7636_12:
@@ -3472,7 +3472,7 @@ translate vietnamese start_f0fe7636_12:
 translate vietnamese start_c6a90a84:
 
     # "我按捺住不知为何忽然开始小鹿乱撞的心，不再去看她的眼睛。"
-    "Tôi đè nén trái tim chẳng hiểu sao bỗng như có nai con chạy loạn, không nhìn vào mắt con bé nữa."
+    "Tôi đè nén trái tim chẳng hiểu sao cứ như như có nai con chạy loạn, không nhìn vào mắt con bé được nữa."
 
 # game/rpy/scripts/script.rpy:981
 translate vietnamese start_264a7dc9:
@@ -3532,13 +3532,13 @@ translate vietnamese start_01fdc5b5:
 translate vietnamese start_87d5b3e8:
 
     # "她小小地愣了一下，旋即露出了有些不好意思的表情。"
-    "Con bé hơi sững lại, rồi lập tức lộ vẻ ngượng ngùng."
+    "Con bé sững lại, rồi lập tức lộ vẻ ngượng ngùng."
 
 # game/rpy/scripts/script.rpy:994
 translate vietnamese start_acdf5c68:
 
     # luxi "这么说来，还有些害羞呢。"
-    luxi "Nói vậy thì cũng hơi ngại thật."
+    luxi "Nói vậy thì đúng là cũng hơi ngại thật."
 
 # game/rpy/scripts/script.rpy:995
 translate vietnamese start_d84701da:
@@ -3592,13 +3592,13 @@ translate vietnamese start_45292dd0:
 translate vietnamese start_fa149127:
 
     # "她像是恶作剧成功的小恶魔一样凑过来窥探我的表情，我不动声色地扭过了头。"
-    "Con bé sán lại dò xét nét mặt tôi như một tiểu ác ma vừa chơi khăm thành công, tôi tỉnh bơ quay mặt đi."
+    "Con bé sán lại dò xét nét mặt tôi như một tiểu ác ma vừa chơi khăm thành công, tôi mặt tỉnh bơ quay mặt đi."
 
 # game/rpy/scripts/script.rpy:1008
 translate vietnamese start_ac963b78:
 
     # shuyu "……所以，你刚才说的“搭戏”具体是指什么？"
-    shuyu "…Vậy “đọc thoại cùng” em vừa nói cụ thể là sao?"
+    shuyu "…Vậy, ý em là sao khi nói “đọc thoại cùng”?"
 
 # game/rpy/scripts/script.rpy:1009
 translate vietnamese start_da504a92:
@@ -3622,7 +3622,7 @@ translate vietnamese start_791c1790:
 translate vietnamese start_e4081357:
 
     # "——听起来比让我给试音提意见还要扯。"
-    "—Nghe còn vô lý hơn cả việc bắt tôi góp ý thử giọng."
+    "—Nghe còn nực cười hơn cả việc bắt tôi góp ý thử giọng."
 
 # game/rpy/scripts/script.rpy:1015
 translate vietnamese start_300b4446:

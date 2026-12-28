@@ -3880,7 +3880,7 @@ translate vietnamese start_eb9674f1:
 translate vietnamese start_d9e61fea:
 
     # "一旦决定了要做某事之后，展现出强大行动力的少女立马站到了我身后，小小的拳头轻柔地落在肩膀上。"
-    "Một khi đã quyết làm gì là bắt tay vào ngay, cô gái lập tức đứng ra sau lưng tôi, nắm tay nhỏ nhắn nhẹ nhàng đấm lên vai."
+    "Một khi đã quyết làm gì là bắt tay vào ngay, con bé lập tức đứng ra sau lưng tôi, nắm tay nhỏ nhắn nhẹ nhàng đấm lên vai."
 
 # game/rpy/scripts/script.rpy:1081
 translate vietnamese start_2caf5702:
@@ -3898,7 +3898,7 @@ translate vietnamese start_d08ecfc0:
 translate vietnamese start_c6f74cb5:
 
     # "这样？"
-    "Thế này?"
+    "Như thế này?"
 
 # game/rpy/scripts/script.rpy:1084
 translate vietnamese start_9faa28e2:
@@ -3994,7 +3994,7 @@ translate vietnamese start_889a5f3c:
 translate vietnamese start_c62aea48:
 
     # shuyu "啊呜……现学现卖就能做得这么好啊……"
-    shuyu "A ư… học đâu dùng đó mà làm tốt vậy luôn…"
+    shuyu "Chà… học đâu dùng đó mà làm tốt vậy luôn…"
 
 # game/rpy/scripts/script.rpy:1101
 translate vietnamese start_8aa57816:

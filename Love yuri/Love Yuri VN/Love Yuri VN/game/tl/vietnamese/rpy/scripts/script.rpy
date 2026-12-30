@@ -4078,7 +4078,7 @@ translate vietnamese start_d6c66c55:
 translate vietnamese start_050b5f20:
 
     # "糟糕，她的手法太过于舒服了……"
-    "Chết thật, tay nghề con bé dễ chịu quá…"
+    "Chết thật, tay nghề con bé đỉnh quá…"
 
 # game/rpy/scripts/script.rpy:1118
 translate vietnamese start_367df9ba:

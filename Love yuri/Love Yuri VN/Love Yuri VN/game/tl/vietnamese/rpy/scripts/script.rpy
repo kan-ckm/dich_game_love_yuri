@@ -4072,7 +4072,7 @@ translate vietnamese start_4423ff21:
 translate vietnamese start_d6c66c55:
 
     # shuyu "我当然记得剧情……只不过……呜……"
-    shuyu "Chị đương nhiên nhớ tình tiết… chỉ là… ư…"
+    shuyu "Chị đương nhiên nhớ tình tiết… chỉ là… ứ…"
 
 # game/rpy/scripts/script.rpy:1117
 translate vietnamese start_050b5f20:
